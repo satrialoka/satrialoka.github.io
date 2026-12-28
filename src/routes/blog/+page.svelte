@@ -6,7 +6,7 @@
 
 <article>
     <section>
-        <h2>ML Study and Research Entries</h2>
+        <h2>Notes and Musings</h2>
         <ul>
             {#each technicalPosts as post}
             <li>
